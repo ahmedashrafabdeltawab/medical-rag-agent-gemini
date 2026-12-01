@@ -1,0 +1,24 @@
+# Environment
+.venv/
+venv/
+env/
+
+# Secrets - never commit API keys
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Generated / large data that can be rebuilt
+data/chroma_db/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Streamlit
+.streamlit/secrets.toml

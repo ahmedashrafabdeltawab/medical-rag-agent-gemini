@@ -1,0 +1,19 @@
+# Core
+python-dotenv>=1.0.0
+
+# Data / RAG
+# NOTE: chromadb pinned to 1.5.9 because the existing data/chroma_db was built
+# with that version (per the handoff). Newer chromadb versions (2.x) changed
+# the internal collection configuration schema and cannot open older DBs
+# without migration/rebuild.
+datasets>=3.0.0
+langchain>=0.3.0
+langchain-text-splitters>=0.3.0
+chromadb==1.5.9
+sentence-transformers>=3.0.0
+
+# LLM
+google-genai>=1.0.0
+
+# Demo UI
+streamlit>=1.40.0
